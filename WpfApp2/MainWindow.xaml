@@ -1,0 +1,38 @@
+﻿<Window x:Class="WpfApp2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp2"
+        mc:Ignorable="d"
+        Title="Wzornik kolorów RGB. Wykonała twoja mama" Height="450" Width="800"
+        Background="Cornsilk">
+	<Grid RowDefinitions="2*,*,*,*,*,*,*" ColumnDefinitions="*,10*,*" Margin="10">
+		<Rectangle Grid.ColumnSpan="3" x:Name="GoyBox" Fill="#FFFFFF" Margin="20" />
+		<TextBlock Grid.Row="1" Grid.ColumnSpan="3" VerticalAlignment="Center" Margin="20,0,0,0">Dobierz kolor suwakami i zapisz przyciskiem:</TextBlock>
+
+		<TextBlock Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center">R</TextBlock>
+		<Slider x:Name="RSlider" Grid.Row="2" Grid.Column="1" Maximum="255" Value="255" VerticalAlignment="Center"
+		        ValueChanged="Slider_OnValueChanged">
+		</Slider>
+		<TextBlock x:Name="RValue" Grid.Row="2" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center">255</TextBlock>
+
+		<TextBlock Grid.Row="3" HorizontalAlignment="Center" VerticalAlignment="Center">G</TextBlock>
+		<Slider x:Name="GSlider" Grid.Row="3" Grid.Column="1" Maximum="255" Value="255" VerticalAlignment="Center"
+		        ValueChanged="Slider_OnValueChanged">
+		</Slider>
+		<TextBlock x:Name="GValue" Grid.Row="3" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center">255</TextBlock>
+
+		<TextBlock Grid.Row="4" HorizontalAlignment="Center" VerticalAlignment="Center">B</TextBlock>
+		<Slider x:Name="BSlider" Grid.Row="4" Grid.Column="1" Maximum="255" Value="255" VerticalAlignment="Center"
+		        ValueChanged="Slider_OnValueChanged">
+		</Slider>
+		<TextBlock x:Name="BValue" Grid.Row="4" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center">255</TextBlock>
+
+		<Button Grid.Row="5" Grid.ColumnSpan="3" MaxWidth="250" Click="ButtonBase_OnClick" Margin="10" Background="Peru">Pobierz</Button>
+		<TextBlock x:Name="GoyResult" Grid.Row="6" Grid.ColumnSpan="3" Padding="10" MaxWidth="250" Margin="10"
+		           Background="#FFFFFF">
+			255, 255, 255
+		</TextBlock>
+	</Grid>
+</Window>
